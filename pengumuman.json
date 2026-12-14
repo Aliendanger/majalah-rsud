@@ -1,20 +1,17 @@
 {"pengumuman":[
 
- {"gambar":"https://aliendanger.github.io/majalah-rsud/pengumuman/giziklinik.png",
+  {"gambar":"https://aliendanger.github.io/majalah-rsud/pengumuman/penyakitdalamnew.png",
   "tampilMulai":"2026-10-30",
-  "tampilSampai":"2026-12-03"},
- 
- {"gambar":"https://aliendanger.github.io/majalah-rsud/pengumuman/tht.png",
+  "tampilSampai":"2026-12-17"},
+
+  {"gambar":"https://aliendanger.github.io/majalah-rsud/pengumuman/penyakitdalamold.png",
   "tampilMulai":"2026-10-30",
-  "tampilSampai":"2026-12-02"},
+  "tampilSampai":"2026-12-18"},
+
  
   {"gambar":"https://aliendanger.github.io/majalah-rsud/pengumuman/mata.png",
   "tampilMulai":"2026-10-30",
   "tampilSampai":"2026-12-16"},
-
- {"gambar":"https://aliendanger.github.io/majalah-rsud/pengumuman/ig7.png",
-  "tampilMulai":"2026-10-30",
-  "tampilSampai":"2026-12-01"},
 
  {"gambar":"https://aliendanger.github.io/majalah-rsud/pengumuman/ig3new.png",
   "tampilMulai":"2026-10-30",
